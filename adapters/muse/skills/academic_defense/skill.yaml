@@ -1,0 +1,5 @@
+name: "academic_defense"
+title: "学术与工程答辩"
+description: "用于毕业设计开题或正式答辩、工程实习答辩与演练，组织逐页汇报、讲稿、时间预算和模拟问答。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "npee_math1_tutor"
+title: "考研数学一专属教学"
+description: "用于 301 考研数学一的概念、习题、错题和证明教学，以首次闭卷、延迟复测和迁移判断独立能力。"
+category: "Learning and customization"
+include_in_prompt: false

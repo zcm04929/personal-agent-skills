@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "skills": [
+    {
+      "name": "academic-literature-review",
+      "source_version": "1.0.0",
+      "source_entrypoint_sha256": "0b48c029ee8f237ff4c7542240a49c96bff633634b751ef0085d6d12efadd626",
+      "scope": "project/.agents/skills",
+      "local_entrypoint_sha256": "a982cb820fe2ad0f0e355f964cdd9f3a98b5a87fdf847d7d86089700a3437362",
+      "files": {
+        "SKILL.md": "a982cb820fe2ad0f0e355f964cdd9f3a98b5a87fdf847d7d86089700a3437362",
+        "agents/openai.yaml": "66b8e9565c39765f60c767e5338c51093cdc73306cf0af896968d37df738f302",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/tests.md": "98b7161b3daf20f3e659835be47429d850c27368625d9b2086820a4639142744"
+      }
+    },
+    {
+      "name": "experiment-validation",
+      "source_version": "1.0.0",
+      "source_entrypoint_sha256": "d5fca5831940a64a169c59806e22b9b6f11d4d6e20b2613e8c38875f4b26921f",
+      "scope": "project/.agents/skills",
+      "local_entrypoint_sha256": "45bc0c1a697c1baa43d3eed668e660d7d60a666ddbce47184208ecc25ac61dbe",
+      "files": {
+        "SKILL.md": "45bc0c1a697c1baa43d3eed668e660d7d60a666ddbce47184208ecc25ac61dbe",
+        "agents/openai.yaml": "44acd193695d72311ddc5b361f513a0f2bc0aa9a79623cd611d242209544a79c",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/SUPERPOWERS-MIT.txt": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "references/esp-now-evidence.md": "61dd08c07171fd61346d8db2bbb04fdc95497651167bf419c43fca38eb3528bd",
+        "references/tests.md": "c8032454a33c0c5ad1fbde617512c7ee78235ea11b4fd11d30c996cfeb9a3dfb"
+      }
+    },
+    {
+      "name": "weekly-research-report",
+      "source_version": "1.0.0",
+      "source_entrypoint_sha256": "6a27c356874126025a067a44e016b0518aef3978ccf8cf09f1a28c5f3a0f6986",
+      "scope": "project/.agents/skills",
+      "local_entrypoint_sha256": "53198897940148bd28c210c95d1ab6bbb34ca79c0a52b78100cd3e80922628a8",
+      "files": {
+        "SKILL.md": "53198897940148bd28c210c95d1ab6bbb34ca79c0a52b78100cd3e80922628a8",
+        "agents/openai.yaml": "1127dd29592d26d3283b960d8b49ed343b261e07510055409f372abbd73ab414",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "references/tests.md": "2ad0872027a459b779e6e5452fa96447bf5e38c1b9780af2f3170c91bafd7e1a"
+      }
+    }
+  ],
+  "restore_sha256": "a8617be1b4e9df367b06d665a7d0eeae6e16a10af38462349b595e3873439bad"
+}

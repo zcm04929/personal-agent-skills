@@ -1,0 +1,13 @@
+interface:
+  display_name: 学术文献研读与综述
+  short_description: 从检索、筛选到全文证据提取，按可追溯来源核查引用和研究空白
+  default_prompt: 请使用 $academic-literature-review 处理我提供的材料并给出可核查结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

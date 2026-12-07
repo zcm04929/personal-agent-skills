@@ -1,0 +1,13 @@
+interface:
+  display_name: 毕设组会报告生成与验收
+  short_description: 把代码、日志和对照实验组织成有日期、有证据、可审查的组会进展
+  default_prompt: 使用 $weekly-research-report 核查本周毕设证据并制作组会提纲。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

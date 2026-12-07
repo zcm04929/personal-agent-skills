@@ -1,0 +1,13 @@
+interface:
+  display_name: 学术与工程答辩
+  short_description: 组织开题与实习答辩的证据、逐页提纲、演讲稿和模拟问答
+  default_prompt: 请使用 $academic-defense 处理我提供的材料并给出可核查结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+name: "scut_811_tutor"
+title: "华南理工大学 811 信号与系统专属伴读"
+description: "用于华南理工大学 811 信号与系统的概念教学、章节伴读、关键推导、波形与频谱解释和闭卷练习。"
+category: "Learning and customization"
+include_in_prompt: false

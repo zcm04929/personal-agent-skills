@@ -1,0 +1,5 @@
+name: "verification_before_completion"
+title: "Verification Before Completion"
+description: "核查实质性交付的当前版本与证据，用于准备交付、提交或宣布文档已修订、代码已修复、测试通过、实验或数据结论成立时；日常聊天和普通理论教学不启用。"
+category: "Work and knowledge"
+include_in_prompt: true

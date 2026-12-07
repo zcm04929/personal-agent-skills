@@ -1,0 +1,40 @@
+# Credentials, local environment, and unreviewed operational settings
+.env
+.env.*
+auth.json
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+id_rsa*
+id_ed25519*
+.mcp.json
+.codex/
+.agents/
+.claude/
+.github/workflows/
+
+# Local history, runtime files, and dependency caches
+*.log
+*.jsonl
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.cache/
+wheelhouse/
+outputs/
+work/
+.DS_Store
+Thumbs.db
+
+# Original backups and offline binary distributions remain local
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.whl
+*.bundle

@@ -1,0 +1,13 @@
+interface:
+  display_name: PowerPoint 可编辑交付
+  short_description: 按源文件与答辩需求验收可编辑对象、讲稿备注、结构和逐页显示
+  default_prompt: 请使用 $pptx 处理我提供的材料并给出可核查结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

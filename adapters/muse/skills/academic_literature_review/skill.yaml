@@ -1,0 +1,5 @@
+name: "academic_literature_review"
+title: "学术文献研读与综述"
+description: "用于学术文献检索、筛选、全文研读、证据提取、引用核查和国内外研究现状综述。"
+category: "Work and knowledge"
+include_in_prompt: false

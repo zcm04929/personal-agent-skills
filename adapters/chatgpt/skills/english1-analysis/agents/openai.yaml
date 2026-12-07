@@ -1,0 +1,13 @@
+interface:
+  display_name: 考研英语一精读与错题分析
+  short_description: 用原文证据和句法拆解英语一阅读，辨析干扰项并安排独立复测
+  default_prompt: 使用 $english1-analysis 核对我的阅读作答、证据句、选项和置信标记。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

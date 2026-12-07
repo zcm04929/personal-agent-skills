@@ -1,0 +1,13 @@
+interface:
+  display_name: 张居正式备考绩效考核
+  short_description: 基于首次闭卷、无提示、延迟复测和迁移证据审计真实学习表现
+  default_prompt: 使用 $performance-evaluation 依据我提供的有日期作答记录完成阶段复盘。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

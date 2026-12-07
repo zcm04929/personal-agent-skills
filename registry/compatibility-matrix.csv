@@ -1,0 +1,50 @@
+platform,deployed_name,skill_id,installation,discovery,execution,automatic_trigger,cross_session,evidence
+chatgpt,verification-before-completion,verification-before-completion,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,npee-math1-tutor,npee-math1-tutor,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,scut-811-tutor,scut-811-tutor,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,systematic-debugging,systematic-debugging,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,performance-evaluation,performance-evaluation,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,english1-analysis,english1-analysis,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,experiment-validation,experiment-validation,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,weekly-research-report,weekly-research-report,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,pptx,pptx,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成 PPTX 原生对象编辑、备注及渲染已验；桌面 PowerPoint 尚未验证,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,presentation-design,presentation-design,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,academic-defense,academic-defense,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,baoyu-infographic,baoyu-infographic,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,academic-literature-review,academic-literature-review,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+chatgpt,npee-politics-tutor,npee-politics-tutor,源冻结时已安装，母库未重新部署,Work 实装及文件读回有旧验收；独立普通 Chat 发现未验证,Work 合成情景已验收；未在此母库重跑,原 OpenAI 元数据设 true；独立普通 Chat 出发的实测未验证,独立普通 Chat 未验证；自动化兼容亦未验证,adapters/chatgpt/README.md
+codex,superpowers:brainstorming,brainstorming,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:dispatching-parallel-agents,dispatching-parallel-agents,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:executing-plans,executing-plans,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:finishing-a-development-branch,finishing-a-development-branch,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:receiving-code-review,receiving-code-review,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:requesting-code-review,requesting-code-review,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:subagent-driven-development,subagent-driven-development,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:systematic-debugging,systematic-debugging,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:test-driven-development,test-driven-development,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:using-git-worktrees,using-git-worktrees,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:using-superpowers,using-superpowers,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:verification-before-completion,verification-before-completion,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:writing-plans,writing-plans,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,superpowers:writing-skills,writing-skills,是，冻结历史,仅临时本地目录 14 项；默认目录 0 项,见 adapters/codex/acceptance.md,未验收原生自动加载,仅 planning 样例显式结构化新会话通过；逐入口未重验,adapters/codex/acceptance.md
+codex,academic-literature-review,academic-literature-review,是，独立私有科研项目,项目内 3 项通过，项目外无此 3 项,读取实际入口后完成三项工作流抽样,独立新模型会话待验,独立新模型会话待验,adapters/codex/acceptance.md
+codex,experiment-validation,experiment-validation,是，独立私有科研项目,项目内 3 项通过，项目外无此 3 项,读取实际入口后完成三项工作流抽样,独立新模型会话待验,独立新模型会话待验,adapters/codex/acceptance.md
+codex,weekly-research-report,weekly-research-report,是，独立私有科研项目,项目内 3 项通过，项目外无此 3 项,读取实际入口后完成三项工作流抽样,独立新模型会话待验,独立新模型会话待验,adapters/codex/acceptance.md
+codex,python-testing-patterns,python-testing-patterns,是，独立专项项目,项目目录验证通过,两次 10 项通过；单独负控预期 1 项失败,独立新模型会话待验,独立新模型会话待验,adapters/codex/acceptance.md
+muse,academic_defense,academic-defense,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,academic_literature_review,academic-literature-review,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,english1_analysis,english1-analysis,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,experiment_validation,experiment-validation,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,npee_math1_tutor,npee-math1-tutor,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,performance_evaluation,performance-evaluation,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,scut_811_tutor,scut-811-tutor,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
+muse,verification_before_completion,verification-before-completion,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,user-confirmed at freeze,adapters/muse/README.md
+Gemini,,,未来候选，未部署,,,,,
+Gemini CLI,,,未来候选，未部署,,,,,
+Antigravity,,,未来候选，未部署,,,,,
+Claude,,,未来候选，未部署,,,,,
+Claude Code,,,未来候选，未部署,,,,,
+DeepSeek,,,未来候选，未部署,,,,,
+DeepSeek Harness,,,未来候选，未部署,,,,,
+豆包工作,,,未来候选，未部署,,,,,
+WorkBuddy,,,未来候选，未部署,,,,,

@@ -1,0 +1,28 @@
+skill_id,frozen_baseline,maintained_version,entrypoint,tracked_sha256,platforms,deployment_count,origin
+academic-defense,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/academic-defense/SKILL.md,53808241938c2e6544d06c6509042052b268b3890720a3475c96e3400be10640,chatgpt;muse,2,个人技能
+academic-literature-review,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/academic-literature-review/SKILL.md,0b48c029ee8f237ff4c7542240a49c96bff633634b751ef0085d6d12efadd626,chatgpt;codex;muse,3,个人技能
+baoyu-infographic,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/baoyu-infographic/SKILL.md,4894c4318c1228fe9f33e2cb1bab62c47c1d2486a5849cce8aea7e2e68284c39,chatgpt,1,chatgpt-baoyu-infographic
+brainstorming,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/brainstorming/SKILL.md,99476557e55f9daa60bee5ba350c2c2800fae621c54f5aca3c32ecb85f803a1a,codex,1,codex-brainstorming
+dispatching-parallel-agents,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/dispatching-parallel-agents/SKILL.md,fc9875393a1dcd6b649bf22d9ff62f3a02080c0ce365932451bc73e63d87ddab,codex,1,codex-dispatching-parallel-agents
+english1-analysis,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/english1-analysis/SKILL.md,b78ca9e44e4e5ab271216549d959d31eb353a7757fd34a77358e888c94bf5759,chatgpt;muse,2,个人技能
+executing-plans,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/executing-plans/SKILL.md,fe85231f6c15b83dfadf1409535d01f304c43b920bc937b1dcc0907ec7824984,codex,1,codex-executing-plans
+experiment-validation,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/experiment-validation/SKILL.md,d5fca5831940a64a169c59806e22b9b6f11d4d6e20b2613e8c38875f4b26921f,chatgpt;codex;muse,3,个人技能
+finishing-a-development-branch,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/finishing-a-development-branch/SKILL.md,2b8cb8f9cabb1951be2ebb1d72da90d3313f7e3705fd25f5b8f2d0432e139bae,codex,1,codex-finishing-a-development-branch
+npee-math1-tutor,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/npee-math1-tutor/SKILL.md,3a4e058a7e904769bdfffa0bccb1197dfe64a45ab168201f11abf1a8a15af726,chatgpt;muse,2,个人技能
+npee-politics-tutor,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/npee-politics-tutor/SKILL.md,e4686d6d44950fc27f7393ac4e131939877e50fc1d5797dd4ea6aa03716e0851,chatgpt,1,个人技能
+performance-evaluation,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/performance-evaluation/SKILL.md,778a7297001cf9605c7d35e9fe58ffcafe8dead985e43665dc74178e4ffdc39f,chatgpt;muse,2,个人技能
+pptx,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/pptx/SKILL.md,dd8f0dc9f43eb3f4c4914c629556e4acd80b37b01d3aaafb9e11d87cf8b07eba,chatgpt,1,chatgpt-pptx
+presentation-design,chatgpt 1.0.0,,,,chatgpt,1,chatgpt-presentation-design
+python-testing-patterns,codex 宿主 1.2.4，单技能以 commit 固定,,upstream/wshobson-agents/python-testing-patterns/SKILL.md,a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175,codex,1,codex-python-testing-patterns
+receiving-code-review,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/receiving-code-review/SKILL.md,bbe7eb200ac9feb97f2620308ba8ecb517837465009a858bc5687695f3d0a6ae,codex,1,codex-receiving-code-review
+requesting-code-review,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/requesting-code-review/SKILL.md,7681db08bd8697f94295c7689e1fc059b7ea76136995b181d8a53f5cbbde7973,codex,1,codex-requesting-code-review
+scut-811-tutor,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/scut-811-tutor/SKILL.md,cbc384739143194bbea9c7a8766db9b902e00242dd69b62d5a9c57cda9d80317,chatgpt;muse,2,个人技能
+subagent-driven-development,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/subagent-driven-development/SKILL.md,ca15b1b17cabe88289d0b30294b8ba5ae83a4199615584a58778b6620b516fb7,codex,1,codex-subagent-driven-development
+systematic-debugging,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/systematic-debugging/SKILL.md,3596760ffebc4598777e21f70e4b6e76121bd02d232c7955ecc1acb93eb32044,chatgpt;codex,2,chatgpt-systematic-debugging
+test-driven-development,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/test-driven-development/SKILL.md,fad42344223013a560fb3f2a9ad40509c5ea569595bab7f064dbf13149e9c53f,codex,1,codex-test-driven-development
+using-git-worktrees,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/using-git-worktrees/SKILL.md,49ac647dd5a65e0e79f87d346005dde8ce27c6886bccf966164917ee8bb4df80,codex,1,codex-using-git-worktrees
+using-superpowers,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/using-superpowers/SKILL.md,3ff749d00d9baa18813a2ec2a114d09b6c0bf6e9938b030aac617c0ea12added,codex,1,codex-using-superpowers
+verification-before-completion,chatgpt 1.1.0,1.0.0 registry baseline; frozen content,core/skills/verification-before-completion/SKILL.md,ba79997f3113b19b95aa50be3b0dbdd004abd402712372bf60ba3ff9891c087f,chatgpt;codex;muse,3,chatgpt-verification-before-completion
+weekly-research-report,chatgpt 1.0.0,1.0.0 registry baseline; frozen content,core/skills/weekly-research-report/SKILL.md,6a27c356874126025a067a44e016b0518aef3978ccf8cf09f1a28c5f3a0f6986,chatgpt;codex,2,个人技能
+writing-plans,codex 6.3.0,,upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/writing-plans/SKILL.md,82e7d50b27b5f460a1f30858408483cbbdda55b1b3da78e3fd86fa7b60573081,codex,1,codex-writing-plans
+writing-skills,codex 6.3.0,,,,codex,1,codex-writing-skills

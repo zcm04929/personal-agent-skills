@@ -1,0 +1,5 @@
+name: "experiment_validation"
+title: "科研实验设计与真实性审查"
+description: "用于科研问题、对照实验设计、采集方案和数据真实性审查，区分理论、仿真与实物实验。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "english1_analysis"
+title: "考研英语一精读与错题分析"
+description: "用于 201 考研英语一的词汇、长难句、阅读精读、证据句定位和错题复测。"
+category: "Learning and customization"
+include_in_prompt: false

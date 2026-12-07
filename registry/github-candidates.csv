@@ -1,0 +1,22 @@
+repository,url,starred_at_utc,category,technical_review,platform_deployment,overlap,recommendation,next_review
+JimLiu/baoyu-skills,https://github.com/JimLiu/baoyu-skills,2026-12-06T12:25:42Z,技能集合,现有信息图适配来源已核对,ChatGPT 信息图适配,信息图和设计,保留固定适配,后续更新逐项比较版权、CLI 和外部服务配置
+op7418/guizang-ppt-skill,https://github.com/op7418/guizang-ppt-skill,2026-12-06T12:25:15Z,演示技能,现有演示来源已核对,ChatGPT 演示设计适配,演示版式,保留来源关系,核对所需资源、许可证原文和可归档范围
+vercel-labs/agent-skills,https://github.com/vercel-labs/agent-skills,2026-12-06T12:24:48Z,工程技能,未审查,未部署,通用工程审查,留作候选,按前端需求核查范围、依赖和运行入口
+wshobson/agents,https://github.com/wshobson/agents,2026-12-06T12:24:15Z,Agent 技能与工作流,固定提交静态审查及单技能验收,Codex 1 项,TDD、审查和数据质量,保留 pytest 专项,其余条目按独立增益筛选
+pbakaus/impeccable,https://github.com/pbakaus/impeccable,2026-12-06T12:23:56Z,设计技能,未审查,未部署,演示设计和前端审查,留作候选,比较准入价值与本地前端规则
+affaan-m/ECC,https://github.com/affaan-m/ECC,2026-12-06T12:22:58Z,Agent 框架,固定提交静态审查,未部署,Superpowers 计划、TDD 和审查,保留专项参考,有 C++ 主机或多轮优化需求时再核查
+microsoft/markitdown,https://github.com/microsoft/markitdown,2026-12-06T12:21:03Z,文档处理工具,固定源码及隔离转换验收,Codex 工具，非技能,文档文本提取,保留依赖锁和恢复指引,升级后复核原样本与扫描件边界
+modelcontextprotocol/servers,https://github.com/modelcontextprotocol/servers,2026-12-06T12:20:15Z,MCP,固定提交静态审查,未部署,本地 Git 及文件能力,按明确需求选择,确认最小工具权限与依赖，逐个审查
+anthropics/skills,https://github.com/anthropics/skills,2026-12-06T12:19:03Z,技能集合,固定提交静态审查,ChatGPT 文档适配,Codex 内置文档能力,保留来源和适配,更新时分别确认子目录许可和脚本依赖
+apimodels/muse-video-prompts,https://github.com/apimodels/muse-video-prompts,2026-12-06T12:18:26Z,工作流参考素材,未审查,未部署,Muse 内容工作流,仅登记,确认原作许可和转载范围
+D4Vinci/Scrapling,https://github.com/D4Vinci/Scrapling,2026-12-06T12:17:59Z,公开网页采集工具,未审查,未部署,现有网页工具,有获准数据源再评估,确认数据范围、授权和网络依赖
+obra/superpowers,https://github.com/obra/superpowers,2026-12-06T12:16:45Z,工程技能框架,固定源码及官方 Codex 安装已审查,Codex 原生；ChatGPT、Muse 有衍生适配,通用调试与交付验证,保留原版和适配关系,复验 Codex 普通会话的原生目录发现
+ComposioHQ/awesome-claude-skills,https://github.com/ComposioHQ/awesome-claude-skills,2026-12-06T12:16:21Z,技能目录,未审查,未部署,收藏与发现,索引参考,按单项来源逐一审查
+hiyouga/LlamaFactory,https://github.com/hiyouga/LlamaFactory,2026-10-15T02:54:52Z,模型科研工具,未审查,未部署,现有技能无直接重叠,保留低优先级候选,有训练实验时核对资源与模型许可
+lm-sys/FastChat,https://github.com/lm-sys/FastChat,2026-10-15T02:53:42Z,模型服务与评测,未审查,未部署,模型评测工具,保留低优先级候选,按实际评测与资源需求检查
+sgl-project/sglang,https://github.com/sgl-project/sglang,2026-10-15T02:53:24Z,模型推理,未审查,未部署,本地模型服务,保留低优先级候选,确认平台、显存及模型版本
+openai/gpt-oss,https://github.com/openai/gpt-oss,2026-10-15T02:50:47Z,开放权重模型,未审查,未部署,现有技能无直接重叠,仅登记,有本地模型需求时确认硬件与许可
+vllm-project/vllm,https://github.com/vllm-project/vllm,2026-10-15T02:50:36Z,模型推理,未审查,未部署,与其他推理引擎用途重叠,保留低优先级候选,按实际平台兼容性筛选
+morluto/rea,https://github.com/morluto/rea,2026-10-15T02:42:16Z,程序分析工具,未审查,未部署,现有技能无直接重叠,仅登记,有明确工程任务后再做独立源码与权限审查
+Panniantong/Agent-Reach,https://github.com/Panniantong/Agent-Reach,2026-10-15T02:40:51Z,Agent 研究与工程集成,未审查,未部署,现有网页工具及连接器,仅登记,有明确服务需求再审查账户访问范围和依赖
+openai/math,https://github.com/openai/math,2026-10-08T15:00:49Z,数学推理科研资源,未审查,未部署,数学辅导的参考边界,仅登记,核对数据和评测许可及适用范围

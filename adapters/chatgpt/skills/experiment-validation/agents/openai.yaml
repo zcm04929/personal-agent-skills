@@ -1,0 +1,13 @@
+interface:
+  display_name: 科研实验设计与真实性审查
+  short_description: 为无线传输实验明确对照、统计口径、原始证据和结论边界
+  default_prompt: 使用 $experiment-validation 审查我的 ESP-NOW 对照实验设计和指标口径。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

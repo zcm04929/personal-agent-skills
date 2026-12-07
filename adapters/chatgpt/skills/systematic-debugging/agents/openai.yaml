@@ -1,0 +1,13 @@
+interface:
+  display_name: 系统化工程故障排查
+  short_description: 用最小复现、逐层证据、单一假设和回归测试定位嵌入式故障
+  default_prompt: 使用 $systematic-debugging 根据我的串口日志和固件版本定位故障。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: 考研政治前置教学
+  short_description: 用理工科可理解的例子讲马原，每次一概念，逐步检验独立理解
+  default_prompt: 请使用 $npee-politics-tutor 处理我提供的材料并给出可核查结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
