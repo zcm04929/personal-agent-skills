@@ -39,12 +39,12 @@ muse,npee_math1_tutor,npee-math1-tutor,verified at freeze,name and skill content
 muse,performance_evaluation,performance-evaluation,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
 muse,scut_811_tutor,scut-811-tutor,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,unverified,adapters/muse/README.md
 muse,verification_before_completion,verification-before-completion,verified at freeze,name and skill content verified at freeze,behavioral check passed at freeze,unverified,user-confirmed at freeze,adapters/muse/README.md
-Gemini,,,未来候选，未部署,,,,,
-Gemini CLI,,,未来候选，未部署,,,,,
-Antigravity,,,未来候选，未部署,,,,,
-Claude,,,未来候选，未部署,,,,,
-Claude Code,,,未来候选，未部署,,,,,
-DeepSeek,,,未来候选，未部署,,,,,
-DeepSeek Harness,,,未来候选，未部署,,,,,
-豆包工作,,,未来候选，未部署,,,,,
-WorkBuddy,,,未来候选，未部署,,,,,
+gemini,,,Reserved / Not Deployed,,,,,adapters/gemini/README.md
+gemini-cli,,,Reserved / Not Deployed,,,,,adapters/gemini-cli/README.md
+antigravity,,,Reserved / Not Deployed,,,,,adapters/antigravity/README.md
+claude,,,Reserved / Not Deployed,,,,,adapters/claude/README.md
+claude-code,,,Reserved / Not Deployed,,,,,adapters/claude-code/README.md
+deepseek,,,Reserved / Not Deployed,,,,,adapters/deepseek/README.md
+deepseek-harness,,,Reserved / Not Deployed,,,,,adapters/deepseek-harness/README.md
+doubao,,,Reserved / Not Deployed,,,,,adapters/doubao/README.md
+workbuddy,,,Reserved / Not Deployed,,,,,adapters/workbuddy/README.md

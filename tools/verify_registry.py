@@ -13,6 +13,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 PLATFORMS = {"chatgpt": 14, "codex": 18, "muse": 8}
+RESERVED = {"gemini", "gemini-cli", "antigravity", "claude", "claude-code", "deepseek",
+            "deepseek-harness", "doubao", "workbuddy"}
+RESERVED_STATE = "Reserved / Not Deployed"
 IDENTIFIER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 SHA256 = re.compile(r"[0-9a-f]{64}\Z")
 FORBIDDEN_FILE = re.compile(r"^\.github/workflows/|(^|/)(?:node_modules|\.venv|wheelhouse|\.git|\.codex|\.agents|\.claude)(?:/|$)|"
@@ -59,6 +62,7 @@ def validate_registry():
     archives = read_csv("archives/manifests/frozen-archives.csv")
     candidates = read_csv("registry/github-candidates.csv")
     matrix = read_csv("registry/compatibility-matrix.csv")
+    platform_rows = read_csv("registry/platforms.csv")
     ids = {row["skill_id"] for row in skills}
     if len(skills) != len(ids) or any(not IDENTIFIER.fullmatch(key) for key in ids):
         raise ValueError("Invalid or duplicate canonical skill ID")
@@ -70,6 +74,33 @@ def validate_registry():
     actual_matrix = {(row["platform"], row["deployed_name"]) for row in matrix if row["deployed_name"]}
     if keys != actual_matrix:
         raise ValueError("Compatibility matrix and deployment mappings disagree")
+    expected_platforms = set(PLATFORMS) | RESERVED
+    actual_platforms = {path.name for path in (ROOT / "adapters").iterdir() if path.is_dir()}
+    if actual_platforms != expected_platforms or len(platform_rows) != len(expected_platforms):
+        raise ValueError("The twelve platform directories and ledger must agree")
+    if {row["platform"] for row in platform_rows} != expected_platforms:
+        raise ValueError("Missing or duplicate platform in the ledger")
+    reserved_rows = [row for row in matrix if not row["deployed_name"]]
+    if len(reserved_rows) != len(RESERVED) or {row["platform"] for row in reserved_rows} != RESERVED:
+        raise ValueError("Reserved platforms and compatibility rows disagree")
+    for row in reserved_rows:
+        reference = f"adapters/{row['platform']}/README.md"
+        if row["installation"] != RESERVED_STATE or row["evidence"] != reference:
+            raise ValueError(f"Reserved compatibility row differs: {row['platform']}")
+    for row in platform_rows:
+        platform = row["platform"]
+        folder = f"adapters/{platform}"
+        historical = [entry for entry in instances if entry["platform"] == platform]
+        if (row["adapter_directory"] != folder or int(row["historical_deployments"]) != len(historical)
+                or int(row["retained_entrypoints"]) != sum(bool(entry["entrypoint"]) for entry in historical)):
+            raise ValueError(f"Incorrect platform counts or path: {platform}")
+        if platform in RESERVED:
+            readme = repo_file(folder + "/README.md")
+            if (row["status"] != RESERVED_STATE or set(readme.parent.iterdir()) != {readme}
+                    or RESERVED_STATE not in readme.read_text(encoding="utf-8")):
+                raise ValueError(f"Reserved platform includes unexpected assets: {platform}")
+        elif row["status"] != "Historical Deployment":
+            raise ValueError(f"Missing historical deployment status: {platform}")
     if {row["platform"] for row in archives} != PLATFORMS.keys() or len(archives) != len(PLATFORMS):
         raise ValueError("All three frozen backups must be represented")
     if any(not SHA256.fullmatch(row["archive_sha256"]) for row in archives):
@@ -135,6 +166,7 @@ def validate_registry():
         if actual - covered:
             raise ValueError(f"Assets missing hash coverage: {sorted(actual - covered)}")
     print(f"{len(skills)} canonical IDs, {len(instances)} deployments, {entry_checks} paths, {muse} Muse YAML and {openai} OpenAI YAML files")
+    print(f"Verified {len(expected_platforms)} platform directories, including {len(RESERVED)} reserved README-only directories")
     print(f"{len(archives)} archive records, {len(upstream)} upstream records, {len(candidates)} star candidates, {len(covered)} asset SHA-256 matches")
 
 

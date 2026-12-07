@@ -4,4 +4,6 @@
 
 原始冻结入口与将来编辑的通用版本有独立字段。ChatGPT 冻结正文是通用维护基线，平台元数据用适配索引与正文关联。Codex 的官方 Superpowers 包作为一个来源，记录 14 个部署实例。Muse 沿用实际目录和 `skill.yaml` 的名称与触发标记。MarkItDown 是独立工具。
 
-三份冻结 ZIP 留在本地。仓库内的选摘是部分来源文件，资料欠缺或需脱敏的实例保留真实部署记录和原始哈希。其他平台只列在兼容性候选中。
+三份冻结 ZIP 留在本地。仓库内的选摘是部分来源文件，资料欠缺或需脱敏的实例保留真实部署记录和原始哈希。
+
+`adapters/` 包含 12 个独立目录。`chatgpt`、`codex`、`muse` 保存真正部署过的资产。`gemini`、`gemini-cli`、`antigravity`、`claude`、`claude-code`、`deepseek`、`deepseek-harness`、`doubao`、`workbuddy` 只保留各自的 Reserved / Not Deployed README。以 [平台总账](../registry/platforms.csv) 和 [兼容性矩阵](../registry/compatibility-matrix.csv) 串联实际目录、历史实例和验证证据。

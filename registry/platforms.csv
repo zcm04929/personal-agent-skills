@@ -1,0 +1,13 @@
+platform,display_name,adapter_directory,status,historical_deployments,retained_entrypoints
+chatgpt,ChatGPT,adapters/chatgpt,Historical Deployment,14,13
+codex,Codex,adapters/codex,Historical Deployment,18,17
+muse,Muse,adapters/muse,Historical Deployment,8,8
+gemini,Gemini,adapters/gemini,Reserved / Not Deployed,0,0
+gemini-cli,Gemini CLI,adapters/gemini-cli,Reserved / Not Deployed,0,0
+antigravity,Antigravity,adapters/antigravity,Reserved / Not Deployed,0,0
+claude,Claude,adapters/claude,Reserved / Not Deployed,0,0
+claude-code,Claude Code,adapters/claude-code,Reserved / Not Deployed,0,0
+deepseek,DeepSeek,adapters/deepseek,Reserved / Not Deployed,0,0
+deepseek-harness,DeepSeek Harness,adapters/deepseek-harness,Reserved / Not Deployed,0,0
+doubao,豆包工作,adapters/doubao,Reserved / Not Deployed,0,0
+workbuddy,WorkBuddy,adapters/workbuddy,Reserved / Not Deployed,0,0
