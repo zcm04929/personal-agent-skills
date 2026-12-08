@@ -6,4 +6,4 @@
 
 三份冻结 ZIP 留在本地。仓库内的选摘是部分来源文件，资料欠缺或需脱敏的实例保留真实部署记录和原始哈希。
 
-`adapters/` 包含 12 个独立目录。`chatgpt`、`codex`、`muse` 保存真正部署过的资产。`gemini`、`gemini-cli`、`antigravity`、`claude`、`claude-code`、`deepseek`、`deepseek-harness`、`doubao`、`workbuddy` 只保留各自的 Reserved / Not Deployed README。以 [平台总账](../registry/platforms.csv) 和 [兼容性矩阵](../registry/compatibility-matrix.csv) 串联实际目录、历史实例和验证证据。
+`adapters/` 包含 12 个独立目录。`chatgpt`、`codex`、`muse` 保存部署资产。`deepseek-harness` 保存用户级部署记录，沿用通用技能文件。`gemini`、`gemini-cli`、`antigravity`、`claude`、`claude-code`、`deepseek`、`doubao`、`workbuddy` 只保留各自的 Reserved / Not Deployed README。以 [平台总账](../registry/platforms.csv) 和 [兼容性矩阵](../registry/compatibility-matrix.csv) 串联实际目录、历史实例和验证证据。
