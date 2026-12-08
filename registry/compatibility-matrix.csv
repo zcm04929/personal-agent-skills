@@ -45,6 +45,11 @@ antigravity,,,Reserved / Not Deployed,,,,,adapters/antigravity/README.md
 claude,,,Reserved / Not Deployed,,,,,adapters/claude/README.md
 claude-code,,,Reserved / Not Deployed,,,,,adapters/claude-code/README.md
 deepseek,,,Reserved / Not Deployed,,,,,adapters/deepseek/README.md
-deepseek-harness,,,Reserved / Not Deployed,,,,,adapters/deepseek-harness/README.md
+deepseek-harness,academic-literature-review,academic-literature-review,用户级已安装；文件哈希通过,用户级发现与显式加载通过,有项目级功能与调用证据,用户级专项自动触发待日常验证,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
+deepseek-harness,experiment-validation,experiment-validation,用户级已安装；文件哈希通过,用户级发现与显式加载通过,用户级组合调用通过,用户级自然语言自动触发通过,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
+deepseek-harness,pptx,pptx,用户级已安装；文件哈希通过,用户级发现与显式加载通过,有项目级功能与调用证据；外部结构检查及 LibreOffice 视觉复核通过,用户级专项自动触发待日常验证,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
+deepseek-harness,systematic-debugging,systematic-debugging,用户级已安装；文件哈希通过,用户级发现与显式加载通过,有项目级功能与调用证据,用户级专项自动触发待日常验证,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
+deepseek-harness,verification-before-completion,verification-before-completion,用户级已安装；文件哈希通过,用户级发现与显式加载通过,用户级组合调用通过,用户级自然语言自动触发通过,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
+deepseek-harness,weekly-research-report,weekly-research-report,用户级已安装；文件哈希通过,用户级发现与显式加载通过,用户级组合调用通过,用户级自然语言自动触发通过,无独立跨会话验收记录,adapters/deepseek-harness/acceptance.md
 doubao,,,Reserved / Not Deployed,,,,,adapters/doubao/README.md
 workbuddy,,,Reserved / Not Deployed,,,,,adapters/workbuddy/README.md

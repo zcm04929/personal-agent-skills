@@ -8,6 +8,6 @@ antigravity,Antigravity,adapters/antigravity,Reserved / Not Deployed,0,0
 claude,Claude,adapters/claude,Reserved / Not Deployed,0,0
 claude-code,Claude Code,adapters/claude-code,Reserved / Not Deployed,0,0
 deepseek,DeepSeek,adapters/deepseek,Reserved / Not Deployed,0,0
-deepseek-harness,DeepSeek Harness,adapters/deepseek-harness,Reserved / Not Deployed,0,0
+deepseek-harness,DeepSeek Harness,adapters/deepseek-harness,Historical Deployment,6,6
 doubao,豆包工作,adapters/doubao,Reserved / Not Deployed,0,0
 workbuddy,WorkBuddy,adapters/workbuddy,Reserved / Not Deployed,0,0

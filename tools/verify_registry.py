@@ -12,9 +12,10 @@ import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PLATFORMS = {"chatgpt": 14, "codex": 18, "muse": 8}
+PLATFORMS = {"chatgpt": 14, "codex": 18, "muse": 8, "deepseek-harness": 6}
+FROZEN_ARCHIVE_PLATFORMS = {"chatgpt", "codex", "muse"}
 RESERVED = {"gemini", "gemini-cli", "antigravity", "claude", "claude-code", "deepseek",
-            "deepseek-harness", "doubao", "workbuddy"}
+            "doubao", "workbuddy"}
 RESERVED_STATE = "Reserved / Not Deployed"
 IDENTIFIER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 SHA256 = re.compile(r"[0-9a-f]{64}\Z")
@@ -101,7 +102,8 @@ def validate_registry():
                 raise ValueError(f"Reserved platform includes unexpected assets: {platform}")
         elif row["status"] != "Historical Deployment":
             raise ValueError(f"Missing historical deployment status: {platform}")
-    if {row["platform"] for row in archives} != PLATFORMS.keys() or len(archives) != len(PLATFORMS):
+    if ({row["platform"] for row in archives} != FROZEN_ARCHIVE_PLATFORMS
+            or len(archives) != len(FROZEN_ARCHIVE_PLATFORMS)):
         raise ValueError("All three frozen backups must be represented")
     if any(not SHA256.fullmatch(row["archive_sha256"]) for row in archives):
         raise ValueError("An archive hash is missing or malformed")
@@ -165,7 +167,9 @@ def validate_registry():
         actual = {p.relative_to(ROOT).as_posix() for p in (ROOT / directory).rglob("*") if p.is_file()}
         if actual - covered:
             raise ValueError(f"Assets missing hash coverage: {sorted(actual - covered)}")
-    print(f"{len(skills)} canonical IDs, {len(instances)} deployments, {entry_checks} paths, {muse} Muse YAML and {openai} OpenAI YAML files")
+    retained_entrypoints = sum(bool(row["entrypoint"]) for row in instances)
+    print(f"{len(skills)} canonical IDs, {len(instances)} deployments, {retained_entrypoints} retained entrypoints "
+          f"({entry_checks} distinct paths), {muse} Muse YAML and {openai} OpenAI YAML files")
     print(f"Verified {len(expected_platforms)} platform directories, including {len(RESERVED)} reserved README-only directories")
     print(f"{len(archives)} archive records, {len(upstream)} upstream records, {len(candidates)} star candidates, {len(covered)} asset SHA-256 matches")
 
