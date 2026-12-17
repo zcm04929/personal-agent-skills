@@ -1,72 +1,69 @@
 # Roadmap
 
-> Status: draft for owner review, 2026-12-17. No dates here are
-> commitments, and no item here claims users, adoption, or demand
-> that does not exist. Items are ordered by what unblocks a honest
-> public release first.
+> Status: updated 2026-12-17 to the v1.0.2 state. `v1.0.1` and
+> `v1.0.2` are released. No dates here are commitments, and no item
+> here claims users, adoption, or demand that does not exist. Items
+> are ordered by what unblocks an honest public release first.
 
-## Now — before any `v1.0.1` tag
+## Done — released in v1.0.1 and v1.0.2 (2026-12-17)
 
-- [x] **P0 — Licence decision for the nine original core skills — DECIDED 2026-12-17.**
-  The owner chose option (a): re-license `academic-defense`,
-  `academic-literature-review`, `english1-analysis`,
-  `experiment-validation`, `npee-math1-tutor`, `npee-politics-tutor`,
-  `performance-evaluation`, `scut-811-tutor`, and
-  `weekly-research-report` under MIT (Copyright (c) 2026 Hernández
-  Zhao). Implementation is prepared as drafts in `relicensing/`
-  (one LICENSE file and one patch note per skill, plus
-  `registry-docs.patch.md` and `PUSH_MANIFEST.md`). `v1.0.1` is no
-  longer blocked on this item; it is still blocked on running Suite 1
-  and the Quick Start and recording the results (see below).
-  See `AUDIT_AND_DRAFTS.md` for the original evidence.
-  Version bump decided 2026-12-17: the nine skills go from 1.0.0
-  to 1.0.1 (licence-only, no functional change); adapter copies
-  (Muse 7, Codex 3) verified and included in the same change — see
-  `relicensing/adapters.patch.md` and
-  `relicensing/CHANGELOG-1.0.1.md`. The 2026-12-07 frozen ZIPs stay
+- [x] **P0 — Licence decision for the nine original core skills — DECIDED 2026-12-17, released in v1.0.1.**
+  The owner chose re-licensing under MIT (Copyright (c) 2026 Hernández
+  Zhao). Nine LICENSE files were added, the nine core `SKILL.md` files
+  and ten adapter copies (Muse 7, Codex 3) were updated to 1.0.1
+  (licence-only, no functional change). The 2026-12-07 frozen ZIPs stay
   1.0.0 as a historical snapshot.
-- [ ] **P0 — Confirm the public exam / thesis context.**
-  Several skills name a specific university, exam, subject codes,
-  target scores, and a graduation-project title. That material is
-  already in the public repository as of 2026-12-17. The owner
-  should confirm, in writing, that he is comfortable with it
-  staying public, or say which items to generalise. The draft
-  README deliberately does not repeat the target scores or the
-  university name in its English introduction.
+- [x] **P0 — Public exam / thesis context — DECIDED 2026-12-17, released in v1.0.2.**
+  The owner chose to generalise: the target university and major code,
+  the exam year, subject and total score targets, and the
+  graduation-project title verbatim were removed from the skill texts
+  and replaced with user-supplied placeholders. Eight skills moved
+  1.0.1 → 1.0.2 (no functional change); skill IDs and directory names
+  are unchanged. Earlier commits and the `v1.0.1` tag still contain the
+  pre-generalisation text in Git history; no history rewrite was done.
+- [x] **P0 — Public release documents published, released in v1.0.1.**
+  `README.md` (bilingual), `docs/QUICKSTART.md`,
+  `docs/MIGRATION-EXAMPLE.md`, `docs/TESTING.md`, `CONTRIBUTING.md`,
+  issue templates, and the release notes were all pushed to `main`.
+  The README was corrected the same day (a stale draft note and a
+  stale version reference were removed).
+- [x] **P1 — Suite 1 (registry integrity) run and recorded.**
+  `tools/verify_registry.py` passes in plain and `--staged` modes on
+  the release heads (27 canonical IDs, 46 deployments, 203 asset
+  SHA-256 matches; `--staged` examined 240 blobs with no flagged
+  credential patterns, forbidden or opaque files). The first run failed
+  on stale tracked-assets hashes and was fixed before the `v1.0.1` tag.
+  See `docs/TESTING.md`.
+- [x] **P1 — Quick Start end-to-end, four platforms, 2026-12-17.**
+  For `verification-before-completion`, discovery + V1–V4 all passed on
+  Muse, DeepSeek Harness (blank-ws, DeepSeek-V4.1-Flash Max) and Codex
+  (upstream Superpowers 6.3.0, GPT-6.3 Astra). On ChatGPT web (ordinary
+  new chat, Instant): discovery failed both by name and with explicit
+  + menu selection (the installed skill file was not read; the answer
+  quoted upstream public text), V1 behaviour was correct but
+  attribution to the installed skill is unconfirmed, V4 passed, V2/V3
+  not run. Recorded in `registry/compatibility-matrix.csv` and the four
+  platform acceptance docs.
+
+## Still open
+
 - [ ] **P0 — Licence gaps for the two metadata-only skills.**
   `presentation-design` (AGPL-3.0, distribution terms not settled)
-  and `writing-skills` (licence pending) must stay metadata-only
-  in v1.0.1. No original files for either are to be added to the
-  public tree until their terms are settled and recorded.
-- [ ] **P0 — Publish the drafts in this folder, after review.**
-  `README.md`, `docs/QUICKSTART.md`, `docs/MIGRATION-EXAMPLE.md`,
-  `docs/TESTING.md`, `CONTRIBUTING.md`, issue templates, and
-  `RELEASE_NOTES_v1.0.1.md` — each to the path listed in
-  `AUDIT_AND_DRAFTS.md`. Nothing in this folder has been pushed
-  to GitHub yet.
-- [ ] **P1 — Run Suite 1 (registry integrity) in the owner's
-  environment and record the result.** See `docs/TESTING.md`.
-  This audit did not run it. A v1.0.1 tag should cite a dated,
-  passing run, not this audit.
-- [ ] **P1 — Run the Quick Start end-to-end on one platform,**
-  as written in `docs/QUICKSTART.md`, and record the V1–V4
-  results. If any step fails as written, fix the guide first —
-  do not fix the result by editing the skill to match the guide.
-
-## Next — v1.1.0 (only after v1.0.1 is honestly releasable)
-
+  and `writing-skills` (licence pending) must stay metadata-only.
+  No original files for either are to be added to the public tree
+  until their terms are settled and recorded.
 - [ ] Re-verify discovery, execution, automatic triggering, and
-  cross-session behaviour for the eight Muse skills in new,
-  ordinary sessions, one platform at a time, and update
+  cross-session behaviour for the remaining skills in new, ordinary
+  sessions, one platform at a time, and update
   `registry/compatibility-matrix.csv` with dated evidence instead
-  of "unverified". Do the same for the ChatGPT skills' independent
-  ordinary-chat discovery, which is currently unverified for all 14.
+  of "unverified". Only `verification-before-completion` has a dated
+  2026-12-17 run on each of the four platforms; the other skills still
+  rest on the 2026-12-07 freeze records.
 - [ ] Re-verify Codex Superpowers discovery in a normal desktop
   new session (the recorded result is 0 of 14 in the default
-  directory, 14 of 14 only in a temporary local directory).
-- [ ] Decide, per skill, whether the DeepSeek Harness V1.0 freeze
-  is accepted by the owner (its changelog entry is still marked
-  "待发布 / pending owner approval").
+  directory, 14 of 14 only in a temporary local directory). The
+  2026-12-17 Quick Start run started Codex from the test directory
+  itself, so the default-directory limitation was not re-tested.
 - [ ] Add a second worked migration example, only if a second
   migration has actually been done and recorded — for example
   ChatGPT → DeepSeek Harness (copy as-is) or Muse → Codex — with

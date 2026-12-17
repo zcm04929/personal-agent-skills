@@ -114,7 +114,7 @@ personal-agent-skills/
                               # themselves stay local and are NOT in this repository
 ```
 
-Counts in this draft are taken from `registry/*.csv` as of the 2026-12-17
+Counts in this README are taken from `registry/*.csv` as of the 2026-12-17
 snapshot: 27 registered skills, 46 deployment records, 12 platform
 directories, 225 files in the repository (excluding `.git`) — 240 files
 after Commit 1 + Commit 2 add 9 LICENSE files and 6 new documents
@@ -163,7 +163,7 @@ Platforms actually deployed to (historical, from `registry/platforms.csv`):
 ChatGPT (14), Codex (18), Muse (8), DeepSeek Harness (6).
 Reserved / not deployed: Gemini, Gemini CLI, Antigravity, Claude,
 Claude Code, DeepSeek, Doubao (豆包), WorkBuddy. A reserved directory
-means "no skill, no install, no acceptance record in v1.0.1" — not a
+means "no skill, no install, no acceptance record in v1.0.2" — not a
 promise that it works there.
 
 ## Installation / copying a skill
@@ -200,14 +200,19 @@ See [`docs/TESTING.md`](docs/TESTING.md) for the full process. In short:
   used to check a data-integrity idea without real experiment data.
 - **Behavioural checks** — each skill's `references/tests.md` lists
   independent test cases to run by hand in a new agent session.
-- **What was NOT re-run in this release preparation:** no skill was
-  re-installed, re-executed, or re-tested on any platform as part of
-  drafting this README. Historical acceptance records (dated 2026-12-07)
-  are cited in `adapters/*/acceptance.md` and
-  `registry/compatibility-matrix.csv`, with their limits stated there
-  (for example, automatic triggering and cross-session behaviour are
-  unverified for most skills). Do not read "verified at freeze" as
-  "verified today on your machine".
+- **What was re-run, and what was not, in this release preparation:**
+  on 2026-12-17, Suite 1 passed on the release head, and the Quick
+  Start V1–V4 for `verification-before-completion` was run in a new
+  session on each of four platforms: discovery + V1–V4 all passed on
+  Muse, DeepSeek Harness and Codex; on ChatGPT web, discovery failed
+  (the installed skill file was not read), V1 behaviour was correct
+  but attribution to the installed skill is unconfirmed, and V4 passed.
+  The other skills were not re-installed, re-executed, or re-tested;
+  their historical acceptance records (dated 2026-12-07) are cited in
+  `adapters/*/acceptance.md` and `registry/compatibility-matrix.csv`,
+  with their limits stated there (for example, automatic triggering
+  and cross-session behaviour are unverified for most skills). Do not
+  read "verified at freeze" as "verified today on your machine".
 
 ## Third-party attribution and licences
 

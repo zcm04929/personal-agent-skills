@@ -1,10 +1,12 @@
 # Changelog
 
-## 待发布
+## v1.0.3
 
 - Quick Start V1–V4 四平台实测结果（2026-12-17）已写入 registry/compatibility-matrix.csv 及各平台验收文档：Muse、DeepSeek Harness、Codex 三路发现与 V1–V4 全部通过；ChatGPT 网页版普通新聊天（Instant）按名发现与 + 菜单显式选用均未加载已安装技能文件（V1 行为正确但归属未证实，V4 通过，V2/V3 未测）。详见 adapters/muse/README.md、adapters/deepseek-harness/acceptance.md、adapters/codex/acceptance.md、adapters/chatgpt/README.md。
 - DeepSeek Harness V1.0 冻结已于 2026-12-17 经所有者审定：六项用户级部署由固定提交 6260d89（1.0.0）重新部署为 99c35ab（1.0.2），18 项文件哈希全数通过；Quick Start 发现与 V1–V4 在 DeepSeek Harness（blank-ws，DeepSeek-V4.1-Flash Max）上全部通过，与 Muse 侧结果一致。详见 adapters/deepseek-harness/acceptance.md。
 - 母库登记更新为 27 种技能、46 个部署实例、44 个保留入口，覆盖 4 个已部署平台及 8 个预留平台。
+- ROADMAP.md 与 README.md 的滞后表述已修正：Roadmap 由“v1.0.1 发版前草稿”更新为 v1.0.2 已发版状态，已办事项标为完成；README 英文部分去掉残留的草稿口径与旧版本号，并写明 2026-12-17 实际重跑的范围（Suite 1 与四平台 Quick Start）与未重跑的范围。此为纯文档修订，无技能内容变化。
+- 本版本只含文档修订。v1.0.2 Release 正文所述“ChatGPT 尚未测试”已过期，以本版本说明为准：ChatGPT 网页版普通新聊天的发现未通过，详见 adapters/chatgpt/README.md。
 
 ## v1.0.2
 
