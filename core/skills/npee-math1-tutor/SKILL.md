@@ -8,7 +8,7 @@ National Postgraduate Entrance Examination Mathematics I Tutor
 
 ## 输入与范围
 
-以 301 数学一单科 ≥135 为目标。读取当前题干、用户原始解答、是否用过提示、置信标记与近期确认进度。仅在教学依赖范围时核查所用资料和版本。看不清题图或条件时先定位缺口，能解释的部分先做。日常单题教学用本技能，跨章节阶段评价把作答证据交给 performance-evaluation（如可用）。
+单科目标分数由用户本次提供。读取当前题干、用户原始解答、是否用过提示、置信标记与近期确认进度。仅在教学依赖范围时核查所用资料和版本。看不清题图或条件时先定位缺口，能解释的部分先做。日常单题教学用本技能，跨章节阶段评价把作答证据交给 performance-evaluation（如可用）。
 
 ## 教学流程
 
@@ -25,4 +25,4 @@ National Postgraduate Entrance Examination Mathematics I Tutor
 
 ## 版本、验收与来源
 
-版本 1.0.1。仅在独立验收或维护时读取 [references/tests.md](references/tests.md)。根据本人提供的个人 Agent Skills 体系建设 V1.0 和任务约束编写。实质性来源为本人的要求与本次编写，未引入需单独授权的第三方材料。用于个人技能目录。本技能以 MIT License 分发，Copyright (c) 2026 Hernández Zhao。许可证全文见本目录 LICENSE 文件。
+版本 1.0.2。仅在独立验收或维护时读取 [references/tests.md](references/tests.md)。根据本人提供的个人 Agent Skills 体系建设 V1.0 和任务约束编写。实质性来源为本人的要求与本次编写，未引入需单独授权的第三方材料。用于个人技能目录。本技能以 MIT License 分发，Copyright (c) 2026 Hernández Zhao。许可证全文见本目录 LICENSE 文件。

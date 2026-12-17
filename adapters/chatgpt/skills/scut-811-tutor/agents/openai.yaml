@@ -1,5 +1,5 @@
 interface:
-  display_name: 华工811信号与系统伴读
+  display_name: 信号与系统伴读
   short_description: 按官方大纲和确认进度讲关键推导、公式条件、图像与闭卷自检
   default_prompt: 使用 $scut-811-tutor 根据我最近确认的章节准备伴读和闭卷自检。
   icon_small: assets/icon.svg

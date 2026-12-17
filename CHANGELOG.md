@@ -5,6 +5,13 @@
 - 登记 DeepSeek Harness V1.0 的六项用户级部署、验收摘要及文件哈希，按固定 Git 提交恢复。版本冻结待所有者审定。
 - 母库登记更新为 27 种技能、46 个部署实例、44 个保留入口，覆盖 4 个已部署平台及 8 个预留平台。
 
+## v1.0.2
+
+- 八项原创技能（academic-defense、academic-literature-review、english1-analysis、experiment-validation、npee-math1-tutor、performance-evaluation、scut-811-tutor、weekly-research-report）由 1.0.1 升至 1.0.2：按所有者 2026-12-17 的决定，泛化个人考研/毕设背景——移除目标院校与专业代码、考试年份、单科与总分目标及毕设正式题名，改为由用户本次提供；工作流程无功能变化。
+- 技能 ID 与目录名未改（例如 scut-811-tutor）：改名会破坏 registry 引用，故只改正文内容；ESP-NOW 作为通用技术示例仍保留在 systematic-debugging 及 Codex 的 esp-now-evidence.md 参考文件中。
+- registry 哈希、部署版本与 maintained_version 同步更新；Suite 1 在新 head 上重跑通过（见发布说明）。
+- npee-politics-tutor 未含个人背景内容，仍为 1.0.1。
+
 ## v1.0.1
 
 - 九项原创技能（academic-defense、academic-literature-review、english1-analysis、experiment-validation、npee-math1-tutor、npee-politics-tutor、performance-evaluation、scut-811-tutor、weekly-research-report）由 1.0.0 升至 1.0.1，仅按 MIT License（Copyright (c) 2026 Hernández Zhao）重新许可，无功能变化。

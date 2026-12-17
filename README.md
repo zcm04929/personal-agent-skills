@@ -262,10 +262,10 @@ any, report it rather than copying it elsewhere.
 > 仓库根目录是 MIT 许可证（Copyright © 2026 Hernández Zhao）。2026-12-17，
 > 所有者已把 `core/skills/` 里的九项原创技能也按同一 MIT 许可证重新许可
 > （Copyright © 2026 Hernández Zhao），每项目录下附 LICENSE 文件，正文
-> 亦写明 MIT 许可。九项技能版本号为 1.0.1（2026-12-17 仅改许可证，无功能变化）。四项改编技能各有自己的 MIT / Apache-2.0 许可证
+> 亦写明 MIT 许可。九项技能中八项版本号为 1.0.2（2026-12-17 泛化个人考研/毕设背景，工作流程无功能变化）；npee-politics-tutor 仍为 1.0.1（2026-12-17 仅改许可证）。四项改编技能各有自己的 MIT / Apache-2.0 许可证
 > （见下文“第三方来源与许可”）。`presentation-design`（AGPL-3.0，分发
 > 条件未定）与 `writing-skills`（许可待定）仍仅保留元数据，不在 MIT
-> 覆盖范围内。本 README 是待审定草稿，尚未发布到仓库。
+> 覆盖范围内。
 
 ### 这是什么——一分钟看懂
 
