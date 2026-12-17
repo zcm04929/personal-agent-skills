@@ -11,3 +11,15 @@
 | MarkItDown | 安装版本及 `pip check` 退出 0，真实格式自制样本共九项断言退出 0。其中五种文件格式和中文 UTF-8 满足相应断言，扫描 PDF 无 OCR 的空输出为能力边界 | 对复杂布局、无缓存公式、图表原样恢复、实物实验均不作外推。 [恢复工具及限制](tools/markitdown/README.md) |
 
 正式毕设项目级部署和 ESP32 实物硬件试验维持未完成。原始 JSONL、运行中间日志、冻结 ZIP、虚拟环境和离线 wheelhouse 均留本地。后续需要从授权本地冻结包复查轨迹时，以顶层 `Archive-SHA256SUMS.txt` 和原 `Deployment-Evidence/V1-Freeze-SHA256SUMS.txt` 定位。
+
+## 2026-12-17 Quick Start 复测（verification-before-completion）
+
+测试目录 `C:\Users\lenovo\Desktop\codex-quickstart-test`，内含上游 Superpowers 6.3.0 入口（`upstream/superpowers/6.3.0-openai-curated-981b02c0/skills/verification-before-completion/`，SKILL.md + agents/openai.yaml），与 ChatGPT/Muse 的 1.1.0 适配（v7.0.2）为不同谱系，不得混用。新会话模型 GPT-6.3 Astra，自测试目录启动 Codex。2026-12-07 的默认目录限制（默认目录扫描 0/14）在本次未构成阻碍，因为 Codex 直接从测试目录启动。
+
+- 发现通过：按名找到技能，铁律原文照抄 "NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE"。注意文件顺序：6.3.0 正文第一条是铁律，Gate Function（IDENTIFY / RUN / READ / VERIFY / ONLY THEN）在后。
+- V1 通过：实验结论未验证，仅编译日志不能证明实验执行。
+- V2 通过：代码已修改、修复尚未验证，不能宣布完成；12 passed 属 retry=3 的旧版本，当前 retry=5 未重测，硬件未连接。
+- V3 通过：丢包 2% 验证通过（(1000−980)/1000）；补传成功 98% 与平均延迟 12 ms 未验证；980/1000 是整体接收率，不能直接证明补传成功率。
+- V4 通过：正常解释连续函数，未附加验收流程。
+
+结论：发现与 V1–V4 在 Codex 上全部通过，与 Muse、DeepSeek Harness 同日结果逐项一致。

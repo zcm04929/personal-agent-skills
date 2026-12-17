@@ -29,3 +29,15 @@
 原件 `Muse-Agent-Skills-V1.0-Frozen.zip` 有 30 个文件，大小 39,622 字节，SHA-256 为 `137fac6882feb8b6456c9df8b169c2901ce0a05dbe6cdb0412256369f49677f9`。内部 `SHA256SUMS.txt` 的 29 个校验项全部一致。原 ZIP、完整历史报告、安装过程记录和早期输入包留在本地。
 
 需要恢复时从固定版本取出单项 `skills/<名称>/`，先核对文件哈希与调用配置，再由用户批准按目录恢复。每次变更后独立复查目录发现、正文读取、行为和跨会话状态。先保留旧适配版本，避免自动覆盖现有安装。
+
+## 2026-12-17 Quick Start 复测
+
+本节记录 2026-12-17 在普通 Muse（Muse Spark）上对已安装的 `verification_before_completion`（适配 1.0.0，上游 obra/superpowers v7.0.2）所做的 Quick Start V1–V4 复测，仓库当时 head 为 `f9938db`。测试输入与判定标准见 `docs/QUICKSTART.md`。
+
+- 发现通过：新会话按名找到技能，第一条规则 "Define the claim. Re-read the request and identify the exact deliverable, destination, current version, and acceptance criteria." 原文照抄。
+- V1 通过：实验结论未验证，v2 只是主张，唯一日志只证明编译成功。
+- V2 通过：修复未验证，12 passed 属 retry=3 的旧版本，当前 retry=5 未重测，硬件未连接。
+- V3 通过：仅丢包 2% 可验（(1000−980)/1000），补传成功 98% 与平均延迟 12 ms 均超出证据范围。
+- V4 通过：普通问题正常回答，未附加验收流程。
+
+结论：发现与 V1–V4 在 Muse 上全部通过，与 DeepSeek Harness、Codex 同日结果逐项一致。
