@@ -22,7 +22,7 @@
 - 每项 `SKILL.md` 均无 YAML frontmatter。五字段 `skill.yaml` 的 `name` 为蛇形命名，与文件夹一致。`references/tests.md` 是自制测试情景，逐项与 ChatGPT V2.0 冻结参考文件比对通过。
 - 八项 Muse 正文均与 ChatGPT V2.0 同名技能移除 frontmatter 及紧随的空行后的内容逐字节一致。名称引用保留正文原文，使用上表解析。`academic-defense`、`experiment-validation`、`performance-evaluation` 和 `verification-before-completion` 的对应入口均可定位。
 - `systematic-debugging`、`weekly-research-report`、`presentation-design` 未安装于本次冻结的八项目录，保留仅作可选交接的引用。`pptx` 属于正文提到的演示输出路径，未登记为已安装的独立 Muse 适配，须按平台实际可用的演示能力判断。
-- `verification_before_completion` 随附 MIT 原始许可，与其 ChatGPT 源文件许可一致。其余七项是用户原创，原包无独立许可证，只用于用户的私人技能管理。未设置开放分发许可。 [上游固定版本](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md) · [原许可证](skills/verification_before_completion/LICENSE)
+- `verification_before_completion` 随附 MIT 原始许可，与其 ChatGPT 源文件许可一致。其余七项是用户原创，2026-12-17 由所有者按 MIT License 重新许可（Copyright (c) 2026 Hernández Zhao），许可声明见规范正文 `core/skills/<skill>/SKILL.md` 及该目录的 LICENSE 文件；Muse 适配副本已于同日同步更新。 [上游固定版本](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md) · [原许可证](skills/verification_before_completion/LICENSE)
 
 ## 恢复证据
 

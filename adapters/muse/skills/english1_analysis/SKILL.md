@@ -17,4 +17,4 @@
 
 ## 版本、验收与来源
 
-版本 1.0.0。仅在独立验收或维护时读取 [references/tests.md](references/tests.md)。根据本人提供的个人 Agent Skills 体系建设 V1.0 和任务约束编写。实质性来源为本人的要求与本次编写，未引入需单独授权的第三方材料。用于个人技能目录，未附开放分发许可。
+版本 1.0.1。仅在独立验收或维护时读取 [references/tests.md](references/tests.md)。根据本人提供的个人 Agent Skills 体系建设 V1.0 和任务约束编写。实质性来源为本人的要求与本次编写，未引入需单独授权的第三方材料。用于个人技能目录。本技能以 MIT License 分发，Copyright (c) 2026 Hernández Zhao。许可证全文见本目录 LICENSE 文件。

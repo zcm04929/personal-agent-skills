@@ -8,4 +8,4 @@
 
 ## 版本、来源与验收
 
-版本 1.0.0。来源为本人建设要求及本次编写。用于个人技能目录，无入包第三方内容，无另附开放分发许可。独立情景见 [references/tests.md](references/tests.md)。
+版本 1.0.1。来源为本人建设要求及本次编写。用于个人技能目录，无入包第三方内容。本技能以 MIT License 分发，Copyright (c) 2026 Hernández Zhao。许可证全文见本目录 LICENSE 文件。独立情景见 [references/tests.md](references/tests.md)。
