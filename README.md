@@ -11,8 +11,6 @@
 > `presentation-design` (AGPL-3.0, distribution terms not settled) and
 > `writing-skills` (licence pending) remain metadata-only and are **not**
 > covered by MIT.
-> This README is a draft prepared for review; it is not yet published
-> to the repository.
 
 ## What this is — in one minute
 
@@ -165,7 +163,7 @@ Platforms actually deployed to (historical, from `registry/platforms.csv`):
 ChatGPT (14), Codex (18), Muse (8), DeepSeek Harness (6).
 Reserved / not deployed: Gemini, Gemini CLI, Antigravity, Claude,
 Claude Code, DeepSeek, Doubao (豆包), WorkBuddy. A reserved directory
-means "no skill, no install, no acceptance record in v1.0.0" — not a
+means "no skill, no install, no acceptance record in v1.0.1" — not a
 promise that it works there.
 
 ## Installation / copying a skill
