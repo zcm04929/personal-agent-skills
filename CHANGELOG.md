@@ -2,7 +2,7 @@
 
 ## 待发布
 
-- 登记 DeepSeek Harness V1.0 的六项用户级部署、验收摘要及文件哈希，按固定 Git 提交恢复。版本冻结待所有者审定。
+- DeepSeek Harness V1.0 冻结已于 2026-12-17 经所有者审定：六项用户级部署由固定提交 6260d89（1.0.0）重新部署为 99c35ab（1.0.2），18 项文件哈希全数通过；Quick Start 发现与 V1–V4 在 DeepSeek Harness（blank-ws，DeepSeek-V4.1-Flash Max）上全部通过，与 Muse 侧结果一致。详见 adapters/deepseek-harness/acceptance.md。
 - 母库登记更新为 27 种技能、46 个部署实例、44 个保留入口，覆盖 4 个已部署平台及 8 个预留平台。
 
 ## v1.0.2
@@ -11,6 +11,7 @@
 - 技能 ID 与目录名未改（例如 scut-811-tutor）：改名会破坏 registry 引用，故只改正文内容；ESP-NOW 作为通用技术示例仍保留在 systematic-debugging 及 Codex 的 esp-now-evidence.md 参考文件中。
 - registry 哈希、部署版本与 maintained_version 同步更新；Suite 1 在新 head 上重跑通过（见发布说明）。
 - npee-politics-tutor 未含个人背景内容，仍为 1.0.1。
+- DeepSeek Harness 用户级已安装副本由 1.0.0 重新部署为 1.0.2（来源固定提交 99c35ab…，2026-12-17）；三项原创技能升至 1.0.2，各新增 MIT LICENSE 文件；adapters/deepseek-harness/hashes.md、README.md 与 acceptance.md 同步更新为 18 项文件，冻结已于同日经所有者审定。
 
 ## v1.0.1
 
